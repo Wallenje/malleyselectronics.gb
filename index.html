@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malley's Electronics &amp; Appliances</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #0066cc, #009966);
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      background-color: #e0f7fa;
+    }
+
+    .feature-item {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin: 15px;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .feature-item:hover {
+      transform: scale(1.05);
+    }
+
+    .feature-item h3 {
+      color: #0066cc;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 300px;
+      margin: 15px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+
+    .product-details {
+      padding: 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-title {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #0066cc;
+    }
+
+    .product-description {
+      font-size: 0.95em;
+      color: #555;
+      flex-grow: 1;
+    }
+
+    .buy-button {
+      background-color: #28a745;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .buy-button:hover {
+      background-color: #218838;
+    }
+
+    footer {
+      background: linear-gradient(to right, #0066cc, #009966);
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+
+    /* Contact and social section */
+    .contact-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      background-color: #b2ebf2;
+    }
+
+    .contact-info, .social-media {
+      margin: 15px;
+      padding: 15px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      max-width: 350px;
+    }
+
+    .contact-info h3, .social-media h3 {
+      margin-top: 0;
+      color: #0066cc;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    .social-links a {
+      display: inline-block;
+      margin: 8px;
+      text-decoration: none;
+      color: #0066cc;
+      font-size: 1.2em;
+    }
+
+    /* Responsive adjustments */
+    @media(max-width: 768px){
+      .features, .contact-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+
+
+
+<header>
+  <h1>Malley's Electronics &amp; Appliances</h1>
+  <p>Your one-stop shop for electronic and home appliances</p>
+</header>
+
+<!-- Features highlights -->
+<div class="features">
+  <div class="feature-item">
+    <h3>Quality Products</h3>
+    <p>Offering top brands and durable electronics &amp; appliances to meet your needs.</p>
+  </div>
+  <div class="feature-item">
+    <h3>Affordable Prices</h3>
+    <p>Competitive pricing on all our products to give you the best deals.</p>
+  </div>
+  <div class="feature-item">
+    <h3>Customer Support</h3>
+    <p>Dedicated support to assist you with any inquiries or issues.</p>
+  </div>
+</div>
+
+<!-- Products showcase -->
+<div class="container">
+  <h2 style="text-align:center; color:#0066cc;">Our Products</h2>
+  <div class="product-grid">
+    <!-- Example Product 1 -->
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200?text=Smart+TV" alt="Smart TV" class="product-image">
+      <div class="product-details">
+        <div class="product-title">Smart LED TV</div>
+        <div class="product-description">
+          Experience vivid visuals with our latest smart LED TVs. Perfect for entertainment.
+        </div>
+        <button class="buy-button">Buy Now</button>
+      </div>
+    </div>
+    <!-- Example Product 2 -->
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200?text=Refrigerator" alt="Refrigerator" class="product-image">
+      <div class="product-details">
+        <div class="product-title">Double Door Refrigerator</div>
+        <div class="product-description">
+          Keep your food fresh and organized with our energy-efficient refrigerators.
+        </div>
+        <button class="buy-button">Buy Now</button>
+      </div>
+    </div>
+    <!-- Example Product 3 -->
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200?text=Washing+Machine" alt="Washing Machine" class="product-image">
+      <div class="product-details">
+        <div class="product-title">Front Load Washing Machine</div>
+        <div class="product-description">
+          Save time and water with our advanced washing machines designed for efficiency.
+        </div>
+        <button class="buy-button">Buy Now</button>
+      </div>
+    </div>
+    <!-- Add more products as needed -->
+  </div>
+</div>
+
+<!-- Contact and social media -->
+<div class="contact-section">
+  <div class="contact-info">
+    <h3>Contact Us</h3>
+    <p>Phone: +254725409011</p>
+    <p>Email: <a href="mailto:malleyselectronics9@gmail.com" style="color:#0066cc;">malleyselectronics@gmail.com</a></p>
+    <p>Address:Naivasha,Karagita Southlake</p>
+  </div>
+  <div class="social-media">
+    <h3>Follow Us</h3>
+    <div class="social-links">
+      <a href="#" title="Facebook" target="_malley electronics">Facebook</a>
+      <a href="#" title="Twitter" target="_malley electronics&gt;Twitter&lt;/a&gt;
+      &lt;a href=" #"="">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  © 2024 Malley's Electronics &amp; Appliances. All rights reserved.
+</footer>
+
+
+<script src="./script.js"></script></body></html>
